@@ -26,6 +26,9 @@
 [submodule "posteriordb"]
 	path = posteriordb
 	url = https://github.com/stan-dev/posteriordb-r
+[submodule "priorsense"]
+	path = priorsense
+	url = https://github.com/stan-dev/priorsense
 [submodule "projpred"]
 	path = projpred
 	url = https://github.com/stan-dev/projpred
